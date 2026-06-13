@@ -1,0 +1,18 @@
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Local data + uploaded resumes (must persist locally, never committed)
+server/data/*.db
+server/data/*.db-*
+server/resumes/*
+!server/resumes/.gitkeep
+
+# Env / logs
+.env
+*.log
+.DS_Store
+
+# Local editor / tooling config (not part of the app)
+.claude/
